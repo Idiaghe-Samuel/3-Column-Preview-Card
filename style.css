@@ -1,0 +1,179 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Libre Franklin", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+}
+
+h1 {
+  font-family: "Oswald", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+}
+
+main {
+  display: flex;
+}
+
+section {
+  height: 30rem;
+  width: 19rem;
+  padding: 60px 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: start;
+}
+
+.sedans {
+  background-color: hsl(31, 77%, 52%);
+  border-top-left-radius: 8px;
+  border-bottom-left-radius: 8px;
+}
+
+.suvs {
+  background-color: hsl(184, 100%, 22%);
+}
+
+.luxury {
+  background-color: hsl(179, 100%, 13%);
+  border-top-right-radius: 8px;
+  border-bottom-right-radius: 8px;
+}
+
+p {
+  line-height: 1.5rem;
+}
+
+button {
+  background-color: white;
+  border: solid white 2.5px;
+  padding: 15px 30px;
+  border-radius: 27px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+button:hover {
+  border: 2.5px solid white;
+  color: white;
+  background: transparent;
+}
+
+.sedanBtn {
+  color: hsl(31, 77%, 52%);
+}
+
+.suvBtn {
+  color: hsl(184, 100%, 22%);
+}
+
+.luxuryBtn {
+  color: hsl(179, 100%, 13%);
+}
+
+.sedans p {
+  width: 13rem;
+}
+
+.suvs p {
+  width: 13.1rem;
+}
+
+.luxury p {
+  width: 13.5rem;
+}
+
+@media screen and (min-width: 350px) and (max-width: 800px) {
+  body {
+    padding: 10px;
+  }
+
+  main {
+    display: flex;
+    flex-direction: column;
+  }
+
+  section {
+    height: 25rem;
+    width: 21rem;
+    padding: 40px 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: start;
+  }
+
+  .sedans {
+    background-color: hsl(31, 77%, 52%);
+    border-top-left-radius: 0px;
+    border-bottom-left-radius: 0px;
+    border-top-left-radius: 8px;
+    border-top-right-radius: 8px;
+  }
+
+  .suvs {
+    background-color: hsl(184, 100%, 22%);
+  }
+
+  .luxury {
+    background-color: hsl(179, 100%, 13%);
+    border-top-right-radius: 0px;
+    border-bottom-right-radius: 0px;
+    border-bottom-left-radius: 8px;
+    border-bottom-right-radius: 8px;
+  }
+
+  p {
+    line-height: 1.5rem;
+  }
+
+  button {
+    background-color: white;
+    border: solid white 2.5px;
+    padding: 15px 30px;
+    border-radius: 27px;
+    cursor: pointer;
+    font-weight: 600;
+  }
+
+  button:hover {
+    border: 2.5px solid white;
+    color: white;
+    background: transparent;
+  }
+
+  .sedanBtn {
+    color: hsl(31, 77%, 52%);
+  }
+
+  .suvBtn {
+    color: hsl(184, 100%, 22%);
+  }
+
+  .luxuryBtn {
+    color: hsl(179, 100%, 13%);
+  }
+
+  .sedans p {
+    width: 15rem;
+  }
+
+  .suvs p {
+    width: 15rem;
+  }
+
+  .luxury p {
+    width: 15rem;
+  }
+}
